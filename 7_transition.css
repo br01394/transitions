@@ -1,0 +1,146 @@
+body{
+	margin:0;
+	
+}
+
+
+#menuItems{
+	background-color: black;
+	
+	display: flex;
+	
+	flex-direction: column;
+	position: fixed;
+	
+	
+	height: 100%;
+	text-align: center;
+	width: 15%;
+	margin: 0;
+	
+	
+}
+#jumpMenu{
+	display: none;
+
+	list-style-type: none;
+	text-align: center;
+	background: orange;
+	margin:0;
+	padding:0;
+	
+}
+
+#recentArticles:hover ~ #jumpMenu{
+	display: inline;
+	background: orange;
+}
+
+#jumpMenu:hover {
+	display: inline;
+}
+
+li:hover{
+	background-color: blue;
+	
+}
+
+li:hover a{
+	color: black;
+}
+
+
+button{
+	
+	background-color: blue;
+	padding: 5px 20px;
+	font-size: 30 px;
+	
+	
+	
+	
+}
+
+button:hover{
+	background-color: orange;
+}
+
+main{
+	position: absolute;
+	left: 15%;
+	width: 85%;
+	
+}
+
+header{
+	margin:0;
+	
+	
+	background-color: red;
+	position: sticky;
+	top:0%;
+	
+	
+	
+	
+}
+
+
+
+header p{
+	
+	text-align: center;
+	font-weight:bold;
+	font-size: 30px;
+	margin:0;
+	padding: 20px 0px;
+	
+	
+}
+
+h1{
+	text-align: center;
+	
+}
+
+
+#container{
+	
+	display: flex;
+	flex-wrap: wrap;
+	
+	
+	flex-wrap: row wrap;
+	
+}
+
+
+#container article{
+	
+	width: 300px;
+	padding: 20px;
+	margin: 20px;
+	color : gray;
+	transition: width 2s, color 2s, padding 2s;
+	
+}
+
+#container article:hover{
+	color: black;
+	padding: 40px;
+	width: 320px;
+}
+
+
+
+article h2 + p::first-letter{
+	font-family: "Times New Roman";
+	font-size: 36px;
+}
+
+#container article a::after{
+	content: url(arrow.png);
+}
+
+
+	
